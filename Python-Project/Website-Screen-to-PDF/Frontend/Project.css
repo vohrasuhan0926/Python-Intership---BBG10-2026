@@ -1,0 +1,127 @@
+/* Premium Website Screenshot to PDF */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #101827, #172b46, #263b58);
+    margin: 0;
+    padding: 40px;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    color: #f5d58a;
+    font-size: 38px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+    text-shadow: 0 3px 15px rgba(245, 213, 138, 0.2);
+}
+
+/* Paragraph */
+p {
+    text-align: center;
+    color: #c5d0df;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Section Headings */
+h2, h3 {
+    color: #f5d58a;
+    margin-top: 30px;
+    font-weight: 600;
+}
+
+/* Buttons */
+button {
+    background: linear-gradient(135deg, #d9ad5b, #f5d58a);
+    color: #142238;
+    border: none;
+    padding: 13px 24px;
+    margin: 10px 6px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 18px rgba(217, 173, 91, 0.2);
+}
+
+button:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(135deg, #f5d58a, #ffe7ad);
+    box-shadow: 0 8px 25px rgba(245, 213, 138, 0.35);
+}
+
+/* Screenshot Preview */
+#preview {
+    display: block;
+    max-width: 100%;
+    max-height: 420px;
+    margin: 20px auto;
+    border: 2px solid #d9ad5b;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    background: #ffffff;
+}
+
+/* Dropdown */
+select {
+    padding: 12px 15px;
+    width: 220px;
+    border: 1px solid #d9ad5b;
+    border-radius: 9px;
+    font-size: 15px;
+    color: #ffffff;
+    background-color: #24364e;
+    outline: none;
+    cursor: pointer;
+}
+
+/* Dropdown Options */
+select option {
+    background: #172b46;
+    color: white;
+}
+
+/* Horizontal Line */
+hr {
+    margin-top: 30px;
+    border: none;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #d9ad5b, transparent);
+}
+
+/* Message */
+#message {
+    color: #f5d58a;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    body {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    button {
+        padding: 11px 16px;
+    }
+
+    select {
+        width: 100%;
+    }
+}

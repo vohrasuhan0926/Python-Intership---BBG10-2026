@@ -1,0 +1,24 @@
+{
+    "manifest_version": 3,
+    "name": "Website Screenshot to PDF",
+    "version": "1.0",
+    "description": "Capture any website screenshot and convert it into PDF",
+
+    "permissions": [
+        "activeTab",
+        "tabs"
+    ],
+
+    "host_permissions": [
+        "http://127.0.0.1:5000/*"
+    ],
+
+    "background": {
+        "service_worker": "Extension/background.js"
+    },
+
+    "action": {
+        "default_title": "Screenshot to PDF",
+        "default_popup": "Frontend/Project.html"
+    }
+}

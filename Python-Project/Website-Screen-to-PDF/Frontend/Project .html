@@ -1,0 +1,45 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="Project.css">
+    </head>
+    <body>
+        <h1>Website Screenshot to PDF</h1>
+        <p>Capture your website and convert it into PDF.</p>
+        <!-- Screenshot Capture -->
+        <button id="capturebtn">Capture Screenshot</button>
+        <h2>Screenshot Preview</h2>
+        <img id="preview" src="" alt="Screenshot Preview">
+        <br>
+        <button id="cancelbtn">Cancel</button>
+        <button id="retrybtn">Retry</button>
+        <hr>
+        <!-- Page Size -->
+        <h3>Choose Page Size</h3>
+        <select id="pageSize">
+            <option value="A4">A4</option>
+            <option value="A3">A3</option>
+            <option value="Letter">Letter</option>    
+        </select>
+        <!-- Orientation -->
+        <h3>Orientation</h3>
+        <select id="orientation">
+            <option value="portrait">Portrait</option>
+            <option value="landscape">Landscape</option>
+        </select>
+        <!-- Fit Behavior -->
+        <h3>Fit Behavior</h3>
+        <select id="fit">
+            <option value="fit">Fit to Page</option>
+            <option value="original">Original</option>
+        </select>
+        <br><br>
+        <!-- PDF Coversion -->
+        <h3>PDF Conversion</h3>
+        <button id="convertBtn">Convert to PDF</button>
+        <button id="downloadBtn">Download PDF</button>
+        <p id="message"></p>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+        <script src="Project.js"></script> 
+    </body>
+       </html>
