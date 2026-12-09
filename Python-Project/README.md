@@ -3,7 +3,9 @@ Website Screenshot to PDF:-
 Student and project
 
 Student: Suhan Imranbhai Vahora
+
 Enrollment id: 2410040978
+
 Project type: Chrome extension with optional local Python service
 
 Purpose and expected result:-
